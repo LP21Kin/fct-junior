@@ -27,7 +27,7 @@ export const PAGE_SOURCES = [
     label: "週會活動表",
     folderId: "1AB91AR2KNiXHek-6nOd275A2_3OlS06E",
     folderName: "2026_周會活動行事曆",
-    fileId: "1c6F0zn9CI_t5rIAtiTZQxOC3BM1olM5i",
+    fileId: "1uzyZbK7GkT38rnuvcnjeMD0QTZkN4UpQ",
     localNames: ["schedule.jpg", "schedule.jpeg"],
   },
   {
