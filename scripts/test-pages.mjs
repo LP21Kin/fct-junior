@@ -22,7 +22,7 @@ const schedule = PAGE_SOURCES.find((page) => page.key === "schedule");
 if (staff?.folderId !== "1A0PJ4OHBINUPHwJEi009AcdVD2-66Pqw" || staff.fileId !== "1xjfDOlSQ0R5DnqgLg_dKKVyhvLCMQMWM") {
   fail("事奉人員 Drive 位置不對。");
 }
-if (schedule?.folderId !== "1AB91AR2KNiXHek-6nOd275A2_3OlS06E" || schedule.fileId !== "1c6F0zn9CI_t5rIAtiTZQxOC3BM1olM5i") {
+if (schedule?.folderId !== "1AB91AR2KNiXHek-6nOd275A2_3OlS06E" || schedule.fileId !== "1uzyZbK7GkT38rnuvcnjeMD0QTZkN4UpQ") {
   fail("週會活動表 Drive 位置不對。");
 }
 const steward = PAGE_SOURCES.find((page) => page.key === "steward");
